@@ -1,0 +1,6 @@
+{
+  "name": "SafeSteps",
+  "description": "SafeSteps is a women's safety platform with SOS triggering, emergency contacts, real-time safety route scoring with Gemini AI, and native voice activation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
